@@ -1,7 +1,7 @@
 ## About Me
 - 🎓 BSCS Student — Virtual University 2025 (Graduated)
 - 💼 Software Developer
-- 🌱 Currently learning **Javascript & Frontend Development**
+- 🌱 Currently learning **React & Frontend Development**
 - 💻 Passionate about building real-world projects
 - 📍 Based in Pakistan
 
